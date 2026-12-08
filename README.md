@@ -1,14 +1,21 @@
-﻿# Minigin
+﻿# BudgetReflectionEngine
+
+An reflection project made upon Minigin, and made my graduation work at DAE (Digital Arts & Entertainment) in 2026-2027.
+The goal is to find what is possible and not possible with reflection in C++26.
+This is done by replicating the Unreal Engine's UProperty with reflection, without using macro's.
+
+C++ 26 brought use Reflection and Annotations, which will be used to recreate the UProperty fields, sadly code generation is one of the things we did not get in C++26.
+
+
+[![Build Status](https://github.com/BudgetArms/BudgetReflectionEngine/actions/workflows/cmake.yml/badge.svg)](https://github.com/BudgetArms/cmake/actions)
+[![Build Status](https://github.com/BudgetArms/minigin/actions/workflows/emscripten.yml/badge.svg)](https://github.com/BudgetArms/emscripten/actions)
+[![GitHub Release](https://img.shields.io/github/v/release/BudgetArms/BudgetReflectionEngine?logo=github&sort=semver)](https://github.com/BudgetArms/BudgetReflectionEngine/releases/latest)
+
+
+# Minigin
 
 Minigin is a very small project using [SDL3](https://www.libsdl.org/) and [glm](https://github.com/g-truc/glm) for 2D c++ game projects. It is in no way a game engine, only a barebone start project where everything sdl related has been set up. It contains glm for vector math, to aleviate the need to write custom vector and matrix classes.
 
-[![Build Status](https://github.com/avadae/minigin/actions/workflows/cmake.yml/badge.svg)](https://github.com/avadae/cmake/actions)
-[![Build Status](https://github.com/avadae/minigin/actions/workflows/emscripten.yml/badge.svg)](https://github.com/avadae/emscripten/actions)
-[![GitHub Release](https://img.shields.io/github/v/release/avadae/minigin?logo=github&sort=semver)](https://github.com/avadae/minigin/releases/latest)
-
-# Goal
-
-Minigin can/may be used as a start project for the exam assignment in the course [Programming 4](https://youtu.be/j96Oh6vzhmg) at DAE. In that assignment students need to recreate a popular 80's arcade game with a game engine they need to program themselves. During the course we discuss several game programming patterns, using the book '[Game Programming Patterns](https://gameprogrammingpatterns.com/)' by [Robert Nystrom](https://github.com/munificent) as reading material.
 
 # Disclaimer
 
